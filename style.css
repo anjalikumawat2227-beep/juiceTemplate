@@ -1,0 +1,145 @@
+*{
+ margin: 0;
+ padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+width: 100%;
+/* height: 100%; */
+}
+body{
+   background-color: black;
+   color: white;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+.card-contiainer{
+   width: 70%;
+   display: flex;
+   justify-content: space-between;
+   padding: 10px;
+
+   & .card{
+   width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #443123, transparent);
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+      & img{
+         width: 170px;
+         height: 250px; 
+      }
+
+      & h2{
+         font-weight: 200;
+      }
+      p{
+         color: rgb(145, 142, 142);
+         text-transform: capitalize;
+         padding: 5px 0;
+         font-family: sans-serif;
+         font-size: 13px;
+      }
+   }
+   & .price{
+   color: #b3790e;
+    font-weight: 500;
+    border-top: 1px solid #835a10;
+    margin-top: 5px;
+    padding-top: 9px;
+   }
+
+}
+.card:hover{
+   border: 2px solid #937031
+}
+
+.hero-container{
+   width: 70%;
+   height: 40%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 10px 0;
+   background: linear-gradient(45deg, #181412, transparent);
+   gap: 30px;
+   border-radius:20px;
+   -webkit-border-radius:20px;
+   -moz-border-radius:20px;
+   -ms-border-radius:20px;
+   -o-border-radius:20px;
+   -webkit-border-radius:20px;
+border: 1px solid rgb(77, 55, 13);
+
+ & .hero-img{
+      & img{
+         width: 200px;
+      }
+   }
+
+   & .hero-info{
+      & h3{
+         color: rgb(184, 131, 32);
+         letter-spacing: 1px;
+         font-size: 10px;
+      }
+      & h1{
+         padding: 10px 0;
+         font-size: 35px;
+         font-weight: 500;
+      }
+      & p{
+         color: gray;
+      }
+      & .descripsion{
+         padding: 10px 0;
+      }
+
+      & .btn{
+         padding: 8px 12px;
+         border: 1px solid rgb(187, 139, 49);
+         color: rgb(192, 140, 45);
+         background: transparent;
+         border-radius: 20px;
+         -webkit-border-radius: 20px;
+         -moz-border-radius: 20px;
+         -ms-border-radius: 20px;
+         -o-border-radius: 20px;
+         margin: 20px 0 0 0;
+}
+   }
+}
+.footer{
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 10px 30px;
+   font-family: sans-serif;
+   font-weight: 100;
+   color: gray;
+   font-size: 12px;
+   letter-spacing: 1px;
+    & .footer-list{
+      ul{
+         display: flex;
+         list-style: none;
+         gap: 30px;
+      }
+    }
+}
+.fa-brands{
+   color: rgb(173, 129, 46);
+   font-size: 15px;
+}
+.contact{
+   display: flex;
+
+   gap: 10px;
+}
